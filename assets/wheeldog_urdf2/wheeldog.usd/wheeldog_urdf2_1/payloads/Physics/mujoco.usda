@@ -1,0 +1,326 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "wheeldog_urdf2"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "wheeldog_urdf2"
+{
+    over "Physics"
+    {
+        over "FL_hip_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "FL_thigh_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "FL_calf_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "FL_foot_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "FR_hip_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "FR_thigh_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "FR_calf_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "FR_foot_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "BL_hip_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "BL_thigh_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "BL_calf_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "BL_foot_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "BR_hip_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "BR_thigh_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "BR_calf_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "BR_foot_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        def MjcActuator "FL_hip_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/FL_hip_joint>
+        }
+
+        def MjcActuator "FL_thigh_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/FL_thigh_joint>
+        }
+
+        def MjcActuator "FL_calf_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/FL_calf_joint>
+        }
+
+        def MjcActuator "FL_foot_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 5
+            uniform double mjc:forceRange:min = -5
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/FL_foot_joint>
+        }
+
+        def MjcActuator "FR_hip_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/FR_hip_joint>
+        }
+
+        def MjcActuator "FR_thigh_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/FR_thigh_joint>
+        }
+
+        def MjcActuator "FR_calf_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/FR_calf_joint>
+        }
+
+        def MjcActuator "FR_foot_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 5
+            uniform double mjc:forceRange:min = -5
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/FR_foot_joint>
+        }
+
+        def MjcActuator "BL_hip_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/BL_hip_joint>
+        }
+
+        def MjcActuator "BL_thigh_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/BL_thigh_joint>
+        }
+
+        def MjcActuator "BL_calf_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/BL_calf_joint>
+        }
+
+        def MjcActuator "BL_foot_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 5
+            uniform double mjc:forceRange:min = -5
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/BL_foot_joint>
+        }
+
+        def MjcActuator "BR_hip_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/BR_hip_joint>
+        }
+
+        def MjcActuator "BR_thigh_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/BR_thigh_joint>
+        }
+
+        def MjcActuator "BR_calf_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 34.400001525878906
+            uniform double mjc:forceRange:min = -34.400001525878906
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/BR_calf_joint>
+        }
+
+        def MjcActuator "BR_foot_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.6981316804885864, -0.01745329238474369, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 5
+            uniform double mjc:forceRange:min = -5
+            uniform double[] mjc:gainPrm = [0.6981316804885864, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            append rel mjc:target = </wheeldog_urdf2/Physics/BR_foot_joint>
+        }
+    }
+}
+

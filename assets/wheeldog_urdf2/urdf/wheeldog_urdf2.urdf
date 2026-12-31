@@ -1,0 +1,1056 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="wheeldog_urdf2">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.0011026 -0.0011976 0.061487"
+        rpy="0 0 0" />
+      <mass
+        value="3.1441" />
+      <inertia
+        ixx="0.0044518"
+        ixy="-1.6517E-05"
+        ixz="1.4355E-05"
+        iyy="0.0096467"
+        iyz="8.1587E-06"
+        izz="0.011104" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.84706 0.84706 0.84706 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="FL_hip_link">
+    <inertial>
+      <origin
+        xyz="0.0415161671308285 0.0233555328257361 -1.22212282516188E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.39110754491354" />
+      <inertia
+        ixx="0.000263472905485988"
+        ixy="4.08169306282333E-05"
+        ixz="-8.97571264973973E-11"
+        iyy="0.000408924964219547"
+        iyz="1.51559845053169E-10"
+        izz="0.000325653252181591" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FL_hip_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FL_hip_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FL_hip_joint"
+    type="revolute">
+    <origin
+      xyz="0.198789184447881 0.0768919515224329 0.050000000000002"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="FL_hip_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="FL_thigh_link">
+    <inertial>
+      <origin
+        xyz="-0.0661192838839124 -0.00148118005543005 -0.0586215532352332"
+        rpy="0 0 0" />
+      <mass
+        value="0.731087268691314" />
+      <inertia
+        ixx="0.00162631971960587"
+        ixy="-3.12179105688904E-06"
+        ixz="0.00128319807702127"
+        iyy="0.00337807227760735"
+        iyz="-2.76760794605559E-06"
+        izz="0.00193595155828363" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FL_thigh_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FL_thigh_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FL_thigh_joint"
+    type="revolute">
+    <origin
+      xyz="0.0499999999999999 0.0770500000000022 0"
+      rpy="0 0 0" />
+    <parent
+      link="FL_hip_link" />
+    <child
+      link="FL_thigh_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="FL_calf_link">
+    <inertial>
+      <origin
+        xyz="0.11151485495868 -0.0421006659815929 0.0129789817994095"
+        rpy="0 0 0" />
+      <mass
+        value="0.175464158094369" />
+      <inertia
+        ixx="5.60925987845493E-05"
+        ixy="8.0882267245885E-07"
+        ixz="9.13340225187712E-05"
+        iyy="0.000926769457115963"
+        iyz="-1.07710918432427E-08"
+        izz="0.000872603200157285" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FL_calf_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FL_calf_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FL_calf_joint"
+    type="revolute">
+    <origin
+      xyz="-0.124601698875897 0.00453316174552659 -0.110472261573882"
+      rpy="0 0 0" />
+    <parent
+      link="FL_thigh_link" />
+    <child
+      link="FL_calf_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="3.14"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="FL_foot_link">
+    <inertial>
+      <origin
+        xyz="-6.51156988434876E-06 -0.00113488135635548 -7.28112835801653E-07"
+        rpy="0 0 0" />
+      <mass
+        value="0.543250092084276" />
+      <inertia
+        ixx="0.000628762958620894"
+        ixy="5.17500990893129E-08"
+        ixz="1.4379827122381E-08"
+        iyy="0.0011729079276507"
+        iyz="6.19446731856526E-09"
+        izz="0.000628852462024375" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FL_foot_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FL_foot_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FL_foot_joint"
+    type="continuous">
+    <origin
+      xyz="0.183559059270698 -0.010033161745528 0.0217802120131686"
+      rpy="0 0 0" />
+    <parent
+      link="FL_calf_link" />
+    <child
+      link="FL_foot_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      effort="5"
+      velocity="10" />
+  </joint>
+  <link
+    name="FR_hip_link">
+    <inertial>
+      <origin
+        xyz="0.041516 -0.023356 1.2257E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.39111" />
+      <inertia
+        ixx="0.00026347"
+        ixy="-4.0817E-05"
+        ixz="-1.4655E-10"
+        iyy="0.00040892"
+        iyz="1.6594E-10"
+        izz="0.00032565" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FR_hip_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FR_hip_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FR_hip_joint"
+    type="revolute">
+    <origin
+      xyz="0.19879 -0.078108 0.05"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="FR_hip_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="FR_thigh_link">
+    <inertial>
+      <origin
+        xyz="-0.066119 0.0014812 -0.058622"
+        rpy="0 0 0" />
+      <mass
+        value="0.73109" />
+      <inertia
+        ixx="0.0016263"
+        ixy="3.1216E-06"
+        ixz="0.0012832"
+        iyy="0.0033781"
+        iyz="2.7678E-06"
+        izz="0.001936" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FR_thigh_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FR_thigh_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FR_thigh_joint"
+    type="revolute">
+    <origin
+      xyz="0.05 -0.07705 0"
+      rpy="0 0 0" />
+    <parent
+      link="FR_hip_link" />
+    <child
+      link="FR_thigh_link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="FR_calf_link">
+    <inertial>
+      <origin
+        xyz="0.111434245069795 0.0421006659815567 0.0136660142879194"
+        rpy="0 0 0" />
+      <mass
+        value="0.175464158093821" />
+      <inertia
+        ixx="5.87069670131662E-05"
+        ixy="-7.84362604323866E-07"
+        ixz="0.000102321689405473"
+        iyy="0.000926769457115952"
+        iyz="-1.97700371246192E-07"
+        izz="0.000869988831928656" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FR_calf_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FR_calf_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FR_calf_joint"
+    type="revolute">
+    <origin
+      xyz="-0.1246 -0.0045332 -0.11047"
+      rpy="0 0 0" />
+    <parent
+      link="FR_thigh_link" />
+    <child
+      link="FR_calf_link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-3.14"
+      upper="0"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="FR_foot_link">
+    <inertial>
+      <origin
+        xyz="6.4996E-06 0.0011349 8.277E-07"
+        rpy="0 0 0" />
+      <mass
+        value="0.54325" />
+      <inertia
+        ixx="0.00062876"
+        ixy="5.1752E-08"
+        ixz="7.7238E-09"
+        iyy="0.0011729"
+        iyz="6.1777E-09"
+        izz="0.00062885" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FR_foot_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/FR_foot_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FR_foot_joint"
+    type="continuous">
+    <origin
+      xyz="0.183559059270698 0.0100331617455283 0.0217802120131682"
+      rpy="0 0 0" />
+    <parent
+      link="FR_calf_link" />
+    <child
+      link="FR_foot_link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      effort="5"
+      velocity="10" />
+  </joint>
+  <link
+    name="BL_hip_link">
+    <inertial>
+      <origin
+        xyz="-0.0415161664725207 0.0233555330947186 1.05286923623993E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.391107579822007" />
+      <inertia
+        ixx="0.00026347292059203"
+        ixy="-4.08169200708787E-05"
+        ixz="-1.10814159711299E-10"
+        iyy="0.000408925007783356"
+        iyz="-1.59685732067486E-10"
+        izz="0.000325653289637199" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BL_hip_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BL_hip_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BL_hip_joint"
+    type="revolute">
+    <origin
+      xyz="-0.19881 0.076892 0.05"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="BL_hip_link" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="BL_thigh_link">
+    <inertial>
+      <origin
+        xyz="0.066119270317624 -0.00148118006058978 -0.0586215684373486"
+        rpy="0 0 0" />
+      <mass
+        value="0.731087267962621" />
+      <inertia
+        ixx="0.00162631952897073"
+        ixy="3.12161026154993E-06"
+        ixz="-0.00128319805408562"
+        iyy="0.00337807227723428"
+        iyz="-2.76781168006427E-06"
+        izz="0.00193595174805132" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BL_thigh_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BL_thigh_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BL_thigh_joint"
+    type="revolute">
+    <origin
+      xyz="-0.0500000000000018 0.0770500000000001 0"
+      rpy="0 0 0" />
+    <parent
+      link="BL_hip_link" />
+    <child
+      link="BL_thigh_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="BL_calf_link">
+    <inertial>
+      <origin
+        xyz="-0.11143424507221 -0.0421006659819134 0.0136660142885557"
+        rpy="0 0 0" />
+      <mass
+        value="0.175464158099261" />
+      <inertia
+        ixx="5.87069670130567E-05"
+        ixy="-7.84362604338704E-07"
+        ixz="-0.000102321689405556"
+        iyy="0.00092676945711586"
+        iyz="1.97700371260646E-07"
+        izz="0.000869988831928681" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BL_calf_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BL_calf_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BL_calf_joint"
+    type="revolute">
+    <origin
+      xyz="0.1246 0.0045332 -0.11047"
+      rpy="0 0 0" />
+    <parent
+      link="BL_thigh_link" />
+    <child
+      link="BL_calf_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-3.14"
+      upper="0"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="BL_foot_link">
+    <inertial>
+      <origin
+        xyz="-6.49958008452911E-06 -0.00113488133029663 8.27505610700996E-07"
+        rpy="0 0 0" />
+      <mass
+        value="0.543250094044757" />
+      <inertia
+        ixx="0.000628761344458232"
+        ixy="5.17527580933165E-08"
+        ixz="-7.72370821939336E-09"
+        iyy="0.00117290792867293"
+        iyz="-6.17990943240514E-09"
+        izz="0.000628854078093739" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BL_foot_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BL_foot_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BL_foot_joint"
+    type="continuous">
+    <origin
+      xyz="-0.183559059270697 -0.0100331617455279 0.0217802120131682"
+      rpy="0 0 0" />
+    <parent
+      link="BL_calf_link" />
+    <child
+      link="BL_foot_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      effort="5"
+      velocity="10" />
+  </joint>
+  <link
+    name="BR_hip_link">
+    <inertial>
+      <origin
+        xyz="-0.0415161666382808 -0.0233555330954097 -1.05757789192751E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.391107577860454" />
+      <inertia
+        ixx="0.000263472920374407"
+        ixy="4.08169198703817E-05"
+        ixz="1.10795855520314E-10"
+        iyy="0.000408925007784618"
+        iyz="-1.59832869237488E-10"
+        izz="0.000325653289652507" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BR_hip_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BR_hip_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BR_hip_joint"
+    type="revolute">
+    <origin
+      xyz="-0.19881 -0.078108 0.05"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="BR_hip_link" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="BR_thigh_link">
+    <inertial>
+      <origin
+        xyz="0.0661192838241206 0.0014811800278374 -0.0586215532240981"
+        rpy="0 0 0" />
+      <mass
+        value="0.731087268025813" />
+      <inertia
+        ixx="0.00162631971925993"
+        ixy="-3.12179101233542E-06"
+        ixz="-0.00128319807700767"
+        iyy="0.00337807227702242"
+        iyz="2.7676078533002E-06"
+        izz="0.00193595155786004" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BR_thigh_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BR_thigh_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BR_thigh_joint"
+    type="revolute">
+    <origin
+      xyz="-0.05 -0.07705 0"
+      rpy="0 0 0" />
+    <parent
+      link="BR_hip_link" />
+    <child
+      link="BR_thigh_link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="BR_calf_link">
+    <inertial>
+      <origin
+        xyz="-0.11151 0.042101 0.012979"
+        rpy="0 0 0" />
+      <mass
+        value="0.17546" />
+      <inertia
+        ixx="5.6093E-05"
+        ixy="8.0882E-07"
+        ixz="-9.1334E-05"
+        iyy="0.00092677"
+        iyz="1.0771E-08"
+        izz="0.0008726" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BR_calf_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BR_calf_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BR_calf_joint"
+    type="revolute">
+    <origin
+      xyz="0.1246 -0.0045332 -0.11047"
+      rpy="0 0 0" />
+    <parent
+      link="BR_thigh_link" />
+    <child
+      link="BR_calf_link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="0"
+      upper="3.14"
+      effort="34.4"
+      velocity="30" />
+    <dynamics
+      damping="0.01"
+      friction="0.1" />
+  </joint>
+  <link
+    name="BR_foot_link">
+    <inertial>
+      <origin
+        xyz="-2.04946559145824E-06 0.00113488136062202 -6.22327109067733E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.543250091616732" />
+      <inertia
+        ixx="0.000628842909621087"
+        ixy="-1.66889112571824E-08"
+        ixz="3.11527524235981E-08"
+        iyy="0.00117290792738429"
+        iyz="-4.93765467603884E-08"
+        izz="0.000628772510590461" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BR_foot_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/BR_foot_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BR_foot_joint"
+    type="continuous">
+    <origin
+      xyz="-0.183559059270697 0.0100331617455276 0.0217802120131686"
+      rpy="0 0 0" />
+    <parent
+      link="BR_calf_link" />
+    <child
+      link="BR_foot_link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      effort="5"
+      velocity="10" />
+  </joint>
+  <link
+    name="imu_link">
+    <inertial>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <mass
+        value="0" />
+      <inertia
+        ixx="0"
+        ixy="0"
+        ixz="0"
+        iyy="0"
+        iyz="0"
+        izz="0" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/imu_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wheeldog_urdf2/meshes/imu_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="imu_joint"
+    type="fixed">
+    <origin
+      xyz="0.000272642283218626 -0.00181973025708199 0.0339903405562174"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="imu_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.vscode/browse.vc.db*
+/logs/
+/train_wheel_v1.log
+*.log
+*.pt
+*.pth
+*.onnx*
+events.out.tfevents.*
