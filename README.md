@@ -2,6 +2,10 @@
 
 基于 **Isaac Lab** + **HIMLoco（Hybrid Internal Model Locomotion）** 的轮足机器人（12 个腿部关节 + 4 个轮毂关节）运动控制项目。目标是在平地稳定轮式巡航，并进一步学会抬腿跨越台阶（台阶高度 0.02–0.16 m，阶梯宽度 0.30 m）。
 
+## 实机演示
+
+[观看实机运行视频](./9cf95604d3ac53025ffb84767785ddd1.mp4)
+
 - 任务注册 ID：
   - 平地：`IsaacContrib-Velocity-Flat-WheelDog-v0`
   - 楼梯：`IsaacContrib-Velocity-Stairs-SimDog-v0`
